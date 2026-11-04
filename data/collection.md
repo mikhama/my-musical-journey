@@ -756,6 +756,21 @@ TBD
 
 ---
 
+### 50. Katarzyna Nosowska — Nigredo
+
+<!-- release:38826492 master:0 -->
+2026-11-04
+
+From: Internet, Poland
+
+Sparked By: 38
+
+TBD
+
+![Cover of Katarzyna Nosowska — Nigredo](https://i.discogs.com/kKBARpOKVB3xyNBU-ngbrfZ3mZGeopr2ovS6VKkhJAk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODI2/NDkyLTE3OTI5NTEx/ODMtNzY4NS5qcGVn.jpeg)
+
+---
+
 ## Colophon
 
 Written between needle drops. Set in Gloock for display, Fraunces for body, and DM Mono for liner notes. Cover art courtesy of the Discogs community database — use the button on each sleeve to find the exact pressing.

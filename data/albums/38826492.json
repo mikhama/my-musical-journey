@@ -1,0 +1,76 @@
+{
+  "release_id": "38826492",
+  "master_id": "0",
+  "title": "Nigredo",
+  "artist": "Katarzyna Nosowska",
+  "sides": [
+    {
+      "side_label": "A",
+      "tracks": [
+        {
+          "title": "SEDNO",
+          "time": "4:35"
+        },
+        {
+          "title": "WSTYD",
+          "time": "3:19"
+        },
+        {
+          "title": "TANGOOO",
+          "time": "4:47"
+        }
+      ]
+    },
+    {
+      "side_label": "B",
+      "tracks": [
+        {
+          "title": "EWAKUACJA",
+          "time": "2:28"
+        },
+        {
+          "title": "SOS CHAOSU",
+          "time": "3:26"
+        },
+        {
+          "title": "SŁOWA",
+          "time": "3:49"
+        }
+      ]
+    },
+    {
+      "side_label": "C",
+      "tracks": [
+        {
+          "title": "MOJA GŁOWA",
+          "time": "3:36"
+        },
+        {
+          "title": "SZKODA BRAW",
+          "time": "3:19"
+        },
+        {
+          "title": "MILCZĘ PATRZĘ",
+          "time": "3:33"
+        }
+      ]
+    },
+    {
+      "side_label": "D",
+      "tracks": [
+        {
+          "title": "SCHRON",
+          "time": "3:21"
+        },
+        {
+          "title": "9/10",
+          "time": "3:29"
+        },
+        {
+          "title": "YOKO",
+          "time": "3:51"
+        }
+      ]
+    }
+  ]
+}

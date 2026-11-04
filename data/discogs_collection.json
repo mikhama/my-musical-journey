@@ -844,7 +844,7 @@
         {
           "name": "Vinyl",
           "qty": "1",
-          "text": "Black Island Labels",
+          "text": "Teldec Press, Black Island Labels",
           "descriptions": [
             "LP",
             "Album"
@@ -2743,6 +2743,7 @@
         {
           "name": "Vinyl",
           "qty": "1",
+          "text": "180-gram",
           "descriptions": [
             "LP",
             "Album",
@@ -3193,6 +3194,64 @@
       ],
       "styles": [
         "Pop Rock"
+      ]
+    },
+    "folder_id": 1
+  },
+  {
+    "id": 38826492,
+    "instance_id": 2201015886,
+    "date_added": "2026-11-04T01:24:15-08:00",
+    "rating": 0,
+    "basic_information": {
+      "id": 38826492,
+      "master_id": 0,
+      "master_url": null,
+      "resource_url": "https://api.discogs.com/releases/38826492",
+      "thumb": "https://i.discogs.com/YTBVPVytvUKxwVGcTSVZq-lIiABMS-i0g5MdMkh3vWw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODI2/NDkyLTE3OTI5NTEx/ODMtNzY4NS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/kKBARpOKVB3xyNBU-ngbrfZ3mZGeopr2ovS6VKkhJAk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODI2/NDkyLTE3OTI5NTEx/ODMtNzY4NS5qcGVn.jpeg",
+      "title": "Nigredo",
+      "year": 2026,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition",
+            "Stereo"
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "name": "Kayax Production & Publishing",
+          "catno": "0000091223",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 485660,
+          "resource_url": "https://api.discogs.com/labels/485660"
+        }
+      ],
+      "artists": [
+        {
+          "name": "Katarzyna Nosowska",
+          "anv": "Nosowska",
+          "join": "",
+          "role": "",
+          "tracks": "",
+          "id": 460206,
+          "resource_url": "https://api.discogs.com/artists/460206"
+        }
+      ],
+      "genres": [
+        "Electronic",
+        "Rock",
+        "Pop"
+      ],
+      "styles": [
+        "Electro"
       ]
     },
     "folder_id": 1
