@@ -1,0 +1,113 @@
+{
+  "release_id": "26978462",
+  "master_id": "3084500",
+  "title": "Awesome Mix Vol 3",
+  "artist": "Guardians Of The Galaxy",
+  "sides": [
+    {
+      "side_label": "A",
+      "tracks": [
+        {
+          "artist": "Radiohead",
+          "title": "Creep (Acoustic Version)",
+          "time": "4:19"
+        },
+        {
+          "artist": "Heart",
+          "title": "Crazy On You",
+          "time": "4:55"
+        },
+        {
+          "artist": "Rainbow",
+          "title": "Since You Been Gone",
+          "time": "3:18"
+        },
+        {
+          "artist": "Spacehog",
+          "title": "In The Meantime",
+          "time": "5:00"
+        }
+      ]
+    },
+    {
+      "side_label": "B",
+      "tracks": [
+        {
+          "artist": "Earth, Wind & Fire",
+          "title": "Reasons",
+          "time": "4:59"
+        },
+        {
+          "artist": "The Flaming Lips",
+          "title": "Do You Realize??",
+          "time": "3:32"
+        },
+        {
+          "artist": "Faith No More",
+          "title": "We Care A Lot",
+          "time": "4:04"
+        },
+        {
+          "artist": "Ehamic",
+          "title": "Koinu No Carnival (From “Minute Waltz”)",
+          "time": "3:11"
+        },
+        {
+          "artist": "Alice Cooper",
+          "title": "I'm Always Chasing Rainbows",
+          "time": "2:10"
+        }
+      ]
+    },
+    {
+      "side_label": "C",
+      "tracks": [
+        {
+          "artist": "The Mowgli's",
+          "title": "San Francisco",
+          "time": "2:54"
+        },
+        {
+          "artist": "X",
+          "title": "Poor Girl",
+          "time": "2:52"
+        },
+        {
+          "artist": "The The",
+          "title": "This Is The Day",
+          "time": "4:57"
+        },
+        {
+          "artist": "Beastie Boys",
+          "title": "No Sleep Till Brooklyn",
+          "time": "4:10"
+        }
+      ]
+    },
+    {
+      "side_label": "D",
+      "tracks": [
+        {
+          "artist": "Florence And The Machine",
+          "title": "Dog Days Are Over",
+          "time": "4:12"
+        },
+        {
+          "artist": "Bruce Springsteen",
+          "title": "Badlands",
+          "time": "4:04"
+        },
+        {
+          "artist": "The Replacements",
+          "title": "I Will Dare",
+          "time": "3:19"
+        },
+        {
+          "artist": "Redbone",
+          "title": "Come And Get Your Love",
+          "time": "4:59"
+        }
+      ]
+    }
+  ]
+}

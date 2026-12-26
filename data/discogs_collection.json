@@ -209,7 +209,9 @@
           "qty": "2",
           "descriptions": [
             "LP",
-            "Compilation"
+            "Album",
+            "Compilation",
+            "Stereo"
           ]
         }
       ],
@@ -2985,7 +2987,7 @@
         {
           "name": "Vinyl",
           "qty": "1",
-          "text": "Gatefold sleeve",
+          "text": "180 Gram",
           "descriptions": [
             "LP",
             "Album",
@@ -3205,8 +3207,8 @@
     "rating": 0,
     "basic_information": {
       "id": 38826492,
-      "master_id": 0,
-      "master_url": null,
+      "master_id": 4401371,
+      "master_url": "https://api.discogs.com/masters/4401371",
       "resource_url": "https://api.discogs.com/releases/38826492",
       "thumb": "https://i.discogs.com/YTBVPVytvUKxwVGcTSVZq-lIiABMS-i0g5MdMkh3vWw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODI2/NDkyLTE3OTI5NTEx/ODMtNzY4NS5qcGVn.jpeg",
       "cover_image": "https://i.discogs.com/kKBARpOKVB3xyNBU-ngbrfZ3mZGeopr2ovS6VKkhJAk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODI2/NDkyLTE3OTI5NTEx/ODMtNzY4NS5qcGVn.jpeg",
@@ -3252,6 +3254,388 @@
       ],
       "styles": [
         "Electro"
+      ]
+    },
+    "folder_id": 1
+  },
+  {
+    "id": 39095913,
+    "instance_id": 2211001463,
+    "date_added": "2026-12-03T03:19:28-08:00",
+    "rating": 0,
+    "basic_information": {
+      "id": 39095913,
+      "master_id": 4412726,
+      "master_url": "https://api.discogs.com/masters/4412726",
+      "resource_url": "https://api.discogs.com/releases/39095913",
+      "thumb": "https://i.discogs.com/PcwYjlBTxFMfd15DTTFzXg2DeU_pVS8rgxLDdpBxtLw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDk1/OTEzLTE3OTcyNTMw/OTQtNTAwOC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/yvQo5EekG8O2DCwB5kbf5YqSpUE7iNWYWua_3M5-V1o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDk1/OTEzLTE3OTcyNTMw/OTQtNTAwOC5qcGVn.jpeg",
+      "title": "Grand Theft Auto VI: The Album",
+      "year": 2026,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "text": "Clear Pink w/ Blue Splatter",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Compilation",
+            "Limited Edition",
+            "Stereo"
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "name": "Atlantic",
+          "catno": "075678578786",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 681,
+          "resource_url": "https://api.discogs.com/labels/681"
+        },
+        {
+          "name": "Rockstar Games",
+          "catno": "075678578786",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 57683,
+          "resource_url": "https://api.discogs.com/labels/57683"
+        }
+      ],
+      "artists": [
+        {
+          "name": "Various",
+          "anv": "",
+          "join": "",
+          "role": "",
+          "tracks": "",
+          "id": 194,
+          "resource_url": "https://api.discogs.com/artists/194"
+        }
+      ],
+      "genres": [
+        "Electronic",
+        "Hip Hop",
+        "Jazz",
+        "Rock",
+        "Latin",
+        "Funk / Soul",
+        "Blues",
+        "Pop",
+        "Folk, World, & Country",
+        "Stage & Screen"
+      ],
+      "styles": [
+        "Soundtrack",
+        "Trap",
+        "Pop Rap",
+        "Synth-pop",
+        "Dance-pop",
+        "Electro",
+        "House",
+        "French House",
+        "Reggaeton",
+        "Corrido",
+        "Country",
+        "Contemporary R&B",
+        "Afrobeat",
+        "Funk",
+        "Blues Rock",
+        "Jazz-Funk"
+      ]
+    },
+    "folder_id": 1
+  },
+  {
+    "id": 39450392,
+    "instance_id": 2217060920,
+    "date_added": "2026-12-20T03:32:37-08:00",
+    "rating": 0,
+    "basic_information": {
+      "id": 39450392,
+      "master_id": 0,
+      "master_url": null,
+      "resource_url": "https://api.discogs.com/releases/39450392",
+      "thumb": "https://i.discogs.com/cTs2a89y3aHVweCY-0S4LvHDwJdz_Mj-J1hWWLbToys/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDUw/MzkyLTE3OTc0Mzg0/MzMtODA0My5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/p-q0Q-aEKTjTAt9luzaxsDpu5SPCJ7jI4x7Nri_6XDU/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDUw/MzkyLTE3OTc0Mzg0/MzMtODA0My5qcGVn.jpeg",
+      "title": "Путешествие вокруг Солнца",
+      "year": 2026,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "descriptions": [
+            "LP",
+            "Album"
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "name": "INXL",
+          "catno": "-",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 4766508,
+          "resource_url": "https://api.discogs.com/labels/4766508"
+        }
+      ],
+      "artists": [
+        {
+          "name": "Би-2",
+          "anv": "",
+          "join": "",
+          "role": "",
+          "tracks": "",
+          "id": 141604,
+          "resource_url": "https://api.discogs.com/artists/141604"
+        }
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Alternative Rock"
+      ]
+    },
+    "folder_id": 1
+  },
+  {
+    "id": 2578691,
+    "instance_id": 2217082604,
+    "date_added": "2026-12-20T04:37:02-08:00",
+    "rating": 0,
+    "basic_information": {
+      "id": 2578691,
+      "master_id": 274624,
+      "master_url": "https://api.discogs.com/masters/274624",
+      "resource_url": "https://api.discogs.com/releases/2578691",
+      "thumb": "https://i.discogs.com/Tg_huQVgveaTlrFCNcvHLq7PuaVqP7GWL6RhSw5ALW4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Nzg2/OTEtMTcxOTk2NjMw/OS01NDIwLmpwZWc.jpeg",
+      "cover_image": "https://i.discogs.com/L-tDKzHYz8qRRInHA3m7SatpBXFCLJIVLZUjSHaO3_c/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Nzg2/OTEtMTcxOTk2NjMw/OS01NDIwLmpwZWc.jpeg",
+      "title": "A Thousand Suns",
+      "year": 2010,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Stereo"
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "name": "Warner Bros. Records",
+          "catno": "9362-49631-8",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 1000,
+          "resource_url": "https://api.discogs.com/labels/1000"
+        },
+        {
+          "name": "Machine Shop Recordings",
+          "catno": "9362-49631-8",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 49462,
+          "resource_url": "https://api.discogs.com/labels/49462"
+        }
+      ],
+      "artists": [
+        {
+          "name": "Linkin Park",
+          "anv": "",
+          "join": "",
+          "role": "",
+          "tracks": "",
+          "id": 40029,
+          "resource_url": "https://api.discogs.com/artists/40029"
+        }
+      ],
+      "genres": [
+        "Hip Hop",
+        "Rock"
+      ],
+      "styles": [
+        "Alternative Rock"
+      ]
+    },
+    "folder_id": 1
+  },
+  {
+    "id": 26978462,
+    "instance_id": 2218951293,
+    "date_added": "2026-12-25T04:36:15-08:00",
+    "rating": 0,
+    "basic_information": {
+      "id": 26978462,
+      "master_id": 3084500,
+      "master_url": "https://api.discogs.com/masters/3084500",
+      "resource_url": "https://api.discogs.com/releases/26978462",
+      "thumb": "https://i.discogs.com/I6dlEi_1ulRRMF9zMLY7_rHJeYwow_qgz2gYnRuYd90/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTc4/NDYyLTE2ODYzODM3/MDQtNjE5Ny5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/5j3b57GTLe0IYu_mFAx08yVzDklv66nk-4ULY4-2Eng/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTc4/NDYyLTE2ODYzODM3/MDQtNjE5Ny5qcGVn.jpeg",
+      "title": "Guardians Of The Galaxy Vol3 (Awesome Mix Vol3)",
+      "year": 2023,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Purple",
+          "descriptions": [
+            "LP"
+          ]
+        },
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Blue [Cobalt]",
+          "descriptions": [
+            "LP"
+          ]
+        },
+        {
+          "name": "All Media",
+          "qty": "1",
+          "descriptions": [
+            "Compilation",
+            "Limited Edition",
+            "Stereo"
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "name": "Hollywood Records",
+          "catno": "D004162301",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 2859,
+          "resource_url": "https://api.discogs.com/labels/2859"
+        }
+      ],
+      "artists": [
+        {
+          "name": "Various",
+          "anv": "",
+          "join": "",
+          "role": "",
+          "tracks": "",
+          "id": 194,
+          "resource_url": "https://api.discogs.com/artists/194"
+        }
+      ],
+      "genres": [
+        "Hip Hop",
+        "Rock",
+        "Funk / Soul",
+        "Pop",
+        "Stage & Screen"
+      ],
+      "styles": [
+        "Alternative Rock",
+        "Punk",
+        "Soundtrack"
+      ]
+    },
+    "folder_id": 1
+  },
+  {
+    "id": 16032457,
+    "instance_id": 2218952280,
+    "date_added": "2026-12-25T04:39:12-08:00",
+    "rating": 0,
+    "basic_information": {
+      "id": 16032457,
+      "master_id": 74519,
+      "master_url": "https://api.discogs.com/masters/74519",
+      "resource_url": "https://api.discogs.com/releases/16032457",
+      "thumb": "https://i.discogs.com/F6KCREqTfRpIh0UUB7q6nOi29fKHZN6eMpkoYiM9AWk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDMy/NDU3LTE2MDIyNjA1/NjUtMzU5OS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/x4d7zXBTD-sxC4sT3H_Rx5unztHdwfGEhHa7_tb5qrA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDMy/NDU3LTE2MDIyNjA1/NjUtMzU5OS5qcGVn.jpeg",
+      "title": "Hybrid Theory",
+      "year": 2020,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue",
+            "Repress"
+          ]
+        },
+        {
+          "name": "Vinyl",
+          "qty": "2",
+          "text": "Gatefold",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Reissue"
+          ]
+        },
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Compilation"
+          ]
+        },
+        {
+          "name": "Box Set",
+          "qty": "1",
+          "text": "20th Anniversary Edition",
+          "descriptions": [
+            "Compilation",
+            "Deluxe Edition"
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "name": "Warner Records",
+          "catno": "093624893233",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 134882,
+          "resource_url": "https://api.discogs.com/labels/134882"
+        },
+        {
+          "name": "Machine Shop Recordings",
+          "catno": "093624893233",
+          "entity_type": "1",
+          "entity_type_name": "Label",
+          "id": 49462,
+          "resource_url": "https://api.discogs.com/labels/49462"
+        }
+      ],
+      "artists": [
+        {
+          "name": "Linkin Park",
+          "anv": "",
+          "join": "",
+          "role": "",
+          "tracks": "",
+          "id": 40029,
+          "resource_url": "https://api.discogs.com/artists/40029"
+        }
+      ],
+      "genres": [
+        "Electronic",
+        "Hip Hop",
+        "Rock"
+      ],
+      "styles": [
+        "Nu Metal",
+        "Breakbeat",
+        "Hip Hop"
       ]
     },
     "folder_id": 1

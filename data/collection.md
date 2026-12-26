@@ -758,7 +758,7 @@ TBD
 
 ### 50. Katarzyna Nosowska — Nigredo
 
-<!-- release:38826492 master:0 -->
+<!-- release:38826492 master:4401371 -->
 2026-11-04
 
 From: Internet, Poland
@@ -768,6 +768,111 @@ Sparked By: 38
 TBD
 
 ![Cover of Katarzyna Nosowska — Nigredo](https://i.discogs.com/kKBARpOKVB3xyNBU-ngbrfZ3mZGeopr2ovS6VKkhJAk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODI2/NDkyLTE3OTI5NTEx/ODMtNzY4NS5qcGVn.jpeg)
+
+---
+
+### 51. Grand Theft Auto VI — Grand Theft Auto VI: The Album
+
+<!-- release:39095913 master:4412726 -->
+2026-12-03
+
+From: Internet, United Kingdom
+
+Sparked By: GTA 6
+
+TBD
+
+![Cover of Various — Grand Theft Auto VI: The Album](https://i.discogs.com/yvQo5EekG8O2DCwB5kbf5YqSpUE7iNWYWua_3M5-V1o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDk1/OTEzLTE3OTcyNTMw/OTQtNTAwOC5qcGVn.jpeg)
+
+---
+
+### 52. Би-2 — Путешествие вокруг Солнца
+
+<!-- release:39450392 master:0 -->
+2026-12-20
+
+From: Internet, Lithuania
+
+Sparked By: 45
+
+TBD
+
+![Cover of Би-2 — Путешествие вокруг Солнца](https://i.discogs.com/p-q0Q-aEKTjTAt9luzaxsDpu5SPCJ7jI4x7Nri_6XDU/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDUw/MzkyLTE3OTc0Mzg0/MzMtODA0My5qcGVn.jpeg)
+
+---
+
+### 53. Linkin Park — A Thousand Suns
+
+<!-- release:2578691 master:274624 -->
+2026-12-20
+
+From: Internet, Poland
+
+Sparked By: 47
+
+TBD
+
+![Cover of Linkin Park — A Thousand Suns](https://i.discogs.com/L-tDKzHYz8qRRInHA3m7SatpBXFCLJIVLZUjSHaO3_c/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Nzg2/OTEtMTcxOTk2NjMw/OS01NDIwLmpwZWc.jpeg)
+
+---
+
+### 54. Guardians Of The Galaxy — Awesome Mix Vol 3
+
+<!-- release:26978462 master:3084500 -->
+2026-12-25
+
+From: Internet, Denmark
+
+Sparked By: Present
+
+TBD
+
+![Cover of Various — Guardians Of The Galaxy Vol3 (Awesome Mix Vol3)](https://i.discogs.com/5j3b57GTLe0IYu_mFAx08yVzDklv66nk-4ULY4-2Eng/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTc4/NDYyLTE2ODYzODM3/MDQtNjE5Ny5qcGVn.jpeg)
+
+---
+
+### 55. Linkin Park — Hybrid Theory [HT:20]
+
+<!-- release:16032457 master:74519 part:0 -->
+2026-12-25
+
+From: Internet, Denmark
+
+Sparked By: 53
+
+TBD
+
+![Cover of Linkin Park — Hybrid Theory](https://i.discogs.com/x4d7zXBTD-sxC4sT3H_Rx5unztHdwfGEhHa7_tb5qrA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDMy/NDU3LTE2MDIyNjA1/NjUtMzU5OS5qcGVn.jpeg)
+
+---
+
+### 56. Linkin Park — Reanimation [HT:20]
+
+<!-- release:16032457 master:74519 part:1 -->
+2026-12-25
+
+From: Internet, Denmark
+
+Sparked By: 55
+
+TBD
+
+![Cover of Linkin Park — Hybrid Theory](https://i.discogs.com/x4d7zXBTD-sxC4sT3H_Rx5unztHdwfGEhHa7_tb5qrA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDMy/NDU3LTE2MDIyNjA1/NjUtMzU5OS5qcGVn.jpeg)
+
+---
+
+### 57. Linkin Park — B-Side Rarities [HT:20]
+
+<!-- release:16032457 master:74519 part:2 -->
+2026-12-25
+
+From: Internet, Denmark
+
+Sparked By: 56
+
+TBD
+
+![Cover of Linkin Park — Hybrid Theory](https://i.discogs.com/x4d7zXBTD-sxC4sT3H_Rx5unztHdwfGEhHa7_tb5qrA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDMy/NDU3LTE2MDIyNjA1/NjUtMzU5OS5qcGVn.jpeg)
 
 ---
 

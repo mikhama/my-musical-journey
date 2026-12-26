@@ -1,0 +1,66 @@
+{
+  "release_id": "16032457",
+  "master_id": "74519",
+  "title": "B-Side Rarities [HT:20]",
+  "artist": "Linkin Park",
+  "sides": [
+    {
+      "side_label": "A",
+      "tracks": [
+        {
+          "title": "One Step Closer (Rock Mix)",
+          "time": "2:37"
+        },
+        {
+          "title": "It's Goin Down",
+          "time": "4:09"
+        },
+        {
+          "title": "Papercut (Live From The BBC)",
+          "time": "3:07"
+        },
+        {
+          "title": "In The End (Live BBC Radio One)",
+          "time": "3:25"
+        },
+        {
+          "title": "Points Of Authority (Live BBC Radio One)",
+          "time": "3:24"
+        },
+        {
+          "title": "High Voltage",
+          "time": "3:44"
+        }
+      ]
+    },
+    {
+      "side_label": "B",
+      "tracks": [
+        {
+          "title": "Step Up (1999 Demo)",
+          "time": "3:54"
+        },
+        {
+          "title": "My December",
+          "time": "4:21"
+        },
+        {
+          "title": "A Place For My Head (Live At Docklands Arena, London)",
+          "time": "3:10"
+        },
+        {
+          "title": "Points Of Authority (Live At Docklands Arena, London)",
+          "time": "3:29"
+        },
+        {
+          "title": "Papercut (Live At Docklands Arena, London)",
+          "time": "3:12"
+        },
+        {
+          "title": "Buy Myself (Marilyn Manson)",
+          "time": "4:27"
+        }
+      ]
+    }
+  ]
+}

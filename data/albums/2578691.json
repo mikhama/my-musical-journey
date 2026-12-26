@@ -1,0 +1,88 @@
+{
+  "release_id": "2578691",
+  "master_id": "274624",
+  "title": "A Thousand Suns",
+  "artist": "Linkin Park",
+  "sides": [
+    {
+      "side_label": "A",
+      "tracks": [
+        {
+          "title": "The Requiem",
+          "time": "2:01"
+        },
+        {
+          "title": "The Radiance",
+          "time": "0:58"
+        },
+        {
+          "title": "Burning In The Skies",
+          "time": "4:13"
+        },
+        {
+          "title": "Empty Spaces",
+          "time": "0:16"
+        },
+        {
+          "title": "When They Come For Me",
+          "time": "4:56"
+        }
+      ]
+    },
+    {
+      "side_label": "B",
+      "tracks": [
+        {
+          "title": "Robot Boy",
+          "time": "4:29"
+        },
+        {
+          "title": "Jornada Del Muerto",
+          "time": "1:35"
+        },
+        {
+          "title": "Waiting For The End",
+          "time": "3:51"
+        },
+        {
+          "title": "Blackout",
+          "time": "4:40"
+        }
+      ]
+    },
+    {
+      "side_label": "C",
+      "tracks": [
+        {
+          "title": "Wretches And Kings",
+          "time": "4:15"
+        },
+        {
+          "title": "Wisdom, Justice, And Love",
+          "time": "1:39"
+        },
+        {
+          "title": "Iridescent",
+          "time": "4:56"
+        }
+      ]
+    },
+    {
+      "side_label": "D",
+      "tracks": [
+        {
+          "title": "Fallout",
+          "time": "1:23"
+        },
+        {
+          "title": "The Catalyst",
+          "time": "5:40"
+        },
+        {
+          "title": "The Messenger",
+          "time": "3:02"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "release_id": "16032457",
+  "master_id": "74519",
+  "title": "Reanimation [HT:20]",
+  "artist": "Linkin Park",
+  "sides": [
+    {
+      "side_label": "A",
+      "tracks": [
+        {
+          "title": "Opening",
+          "time": "1:07"
+        },
+        {
+          "title": "Pts.Of.Athrty",
+          "time": "3:45"
+        },
+        {
+          "title": "Enth E Nd",
+          "time": "3:59"
+        },
+        {
+          "title": "[Chali]",
+          "time": "0:23"
+        },
+        {
+          "title": "Frgt/10",
+          "time": "3:32"
+        },
+        {
+          "title": "P5hng Me A*wy",
+          "time": "4:37"
+        }
+      ]
+    },
+    {
+      "side_label": "B",
+      "tracks": [
+        {
+          "title": "Plc.4 Mie Hæd",
+          "time": "4:20"
+        },
+        {
+          "title": "X-Ecutioner Style",
+          "time": "1:49"
+        },
+        {
+          "title": "H! Vltg3",
+          "time": "3:30"
+        },
+        {
+          "title": "[Riff Raff]",
+          "time": "0:21"
+        },
+        {
+          "title": "Wth>You",
+          "time": "4:12"
+        }
+      ]
+    },
+    {
+      "side_label": "C",
+      "tracks": [
+        {
+          "title": "Ntr\\Mssion",
+          "time": "0:29"
+        },
+        {
+          "title": "Ppr:Kut",
+          "time": "3:26"
+        },
+        {
+          "title": "Rnw@y",
+          "time": "3:13"
+        },
+        {
+          "title": "My<Dsmbr",
+          "time": "4:17"
+        },
+        {
+          "title": "[Stef]",
+          "time": "0:10"
+        },
+        {
+          "title": "By_Myslf",
+          "time": "3:42"
+        }
+      ]
+    },
+    {
+      "side_label": "D",
+      "tracks": [
+        {
+          "title": "Kyur4 Th Ich",
+          "time": "2:32"
+        },
+        {
+          "title": "1 Stp Klosr",
+          "time": "5:46"
+        },
+        {
+          "title": "Krwlng",
+          "time": "5:40"
+        }
+      ]
+    }
+  ]
+}

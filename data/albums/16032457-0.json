@@ -1,0 +1,66 @@
+{
+  "release_id": "16032457",
+  "master_id": "74519",
+  "title": "Hybrid Theory [HT:20]",
+  "artist": "Linkin Park",
+  "sides": [
+    {
+      "side_label": "A",
+      "tracks": [
+        {
+          "title": "Papercut",
+          "time": "3:05"
+        },
+        {
+          "title": "One Step Closer",
+          "time": "2:37"
+        },
+        {
+          "title": "With You",
+          "time": "3:23"
+        },
+        {
+          "title": "Points Of Authority",
+          "time": "3:20"
+        },
+        {
+          "title": "Crawling",
+          "time": "3:29"
+        },
+        {
+          "title": "Runaway",
+          "time": "3:04"
+        }
+      ]
+    },
+    {
+      "side_label": "B",
+      "tracks": [
+        {
+          "title": "By Myself",
+          "time": "3:10"
+        },
+        {
+          "title": "In The End",
+          "time": "3:36"
+        },
+        {
+          "title": "A Place For My Head",
+          "time": "3:05"
+        },
+        {
+          "title": "Forgotten",
+          "time": "3:14"
+        },
+        {
+          "title": "Cure For The Itch",
+          "time": "2:37"
+        },
+        {
+          "title": "Pushing Me Away",
+          "time": "3:11"
+        }
+      ]
+    }
+  ]
+}

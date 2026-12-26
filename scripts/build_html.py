@@ -68,8 +68,13 @@ def parse_md():
     )
     for num_str, artist, album, block in record_blocks:
         num = int(num_str)
-        release_m = re.search(r"<!--\s*release:(\d+)\s+master:(\d+)\s*-->", block)
+        release_m = re.search(
+            r"<!--\s*release:(\d+)\s+master:(\d+)"
+            r"(?:\s+part:(\d+))?\s*-->",
+            block,
+        )
         release_id = release_m.group(1) if release_m else ""
+        part = int(release_m.group(3)) if release_m and release_m.group(3) is not None else None
         date_m = re.search(r"(\d{4}-\d{2}-\d{2})", block)
         date_str = date_m.group(1) if date_m else ""
         from_m = re.search(r"From:\s*(.+)", block)
@@ -92,6 +97,7 @@ def parse_md():
             "artist": artist.strip(),
             "album": album.strip(),
             "release_id": release_id,
+            "part": part,
             "date": date_str,
             "from": from_str,
             "sparked_by": sparked_by,
@@ -118,27 +124,75 @@ def parse_md():
 # ── Image downloading ─────────────────────────────────────────────────────────
 
 def download_images(records):
-    IMAGES_DIR.mkdir(exist_ok=True)
+    """Download a release's front cover and save it for each collection part.
+
+    Files are named <release_id>.<ext> for records without a part and
+    <release_id>-<part>.<ext> for records with a part. All parts of the
+    same release use the same front-cover image, fetched only once.
+    """
+    IMAGES_DIR.mkdir(parents=True, exist_ok=True)
+
+    # Group records by release so every part can reuse the same source cover.
+    records_by_release = {}
     for rec in records:
-        if not rec["cover_url"] or not rec["release_id"]:
+        release_id = rec.get("release_id")
+        if release_id:
+            records_by_release.setdefault(release_id, []).append(rec)
+
+    for release_id, release_records in records_by_release.items():
+        # Use the first available cover URL, regardless of which part has it.
+        cover_url = next(
+            (rec["cover_url"] for rec in release_records if rec.get("cover_url")),
+            "",
+        )
+
+        if not cover_url:
             continue
-        ext = ".png" if rec["cover_url"].split("?")[0].endswith(".png") else ".jpeg"
-        filename = f"{rec['release_id']}{ext}"
-        filepath = IMAGES_DIR / filename
-        rec["local_cover"] = f"images/{filename}"
-        if filepath.exists():
+
+        url_path = cover_url.split("?", 1)[0].lower()
+        ext = ".png" if url_path.endswith(".png") else ".jpeg"
+
+        # Each part gets its own filename, while sharing the same cover image.
+        record_paths = []
+        for rec in release_records:
+            part_suffix = f"-{rec['part']}" if rec.get("part") is not None else ""
+            filename = f"{release_id}{part_suffix}{ext}"
+            filepath = IMAGES_DIR / filename
+            rec["local_cover"] = f"images/{filename}"
+            record_paths.append((rec, filepath))
+
+        missing_paths = [
+            (rec, filepath)
+            for rec, filepath in record_paths
+            if not filepath.exists()
+        ]
+        if not missing_paths:
             continue
-        print(f"Downloading cover for #{rec['num']:02d} {rec['artist']} — {rec['album']}...")
+
+        first_record = release_records[0]
+        print(
+            f"Downloading cover for release {release_id} "
+            f"and saving {len(missing_paths)} missing part image(s): "
+            f"{first_record['artist']} — {first_record['album']}..."
+        )
+
         try:
             req = urllib.request.Request(
-                rec["cover_url"],
+                cover_url,
                 headers={"User-Agent": "MyMusicalJourney/1.0"},
             )
             with urllib.request.urlopen(req) as resp:
-                filepath.write_bytes(resp.read())
+                image_data = resp.read()
+
+            # Fetch once, then write the same front cover to every missing file.
+            for _, filepath in missing_paths:
+                filepath.write_bytes(image_data)
+
         except urllib.error.URLError as e:
             print(f"  Warning: failed to download: {e}", file=sys.stderr)
-            rec["local_cover"] = rec["cover_url"]
+            # Fall back to the same remote cover URL for every part.
+            for rec, _ in record_paths:
+                rec["local_cover"] = cover_url
 
 
 # ── Template helpers ──────────────────────────────────────────────────────────
@@ -448,3 +502,5 @@ def build():
 
 if __name__ == "__main__":
     build()
+
+

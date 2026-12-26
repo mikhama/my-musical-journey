@@ -345,8 +345,60 @@
   {
     "id": "50",
     "release_id": "38826492",
-    "master_id": "0",
+    "master_id": "4401371",
     "title": "Nigredo",
     "artist": "Katarzyna Nosowska"
+  },
+  {
+    "id": "51",
+    "release_id": "39095913",
+    "master_id": "4412726",
+    "title": "Grand Theft Auto VI: The Album",
+    "artist": "Grand Theft Auto VI"
+  },
+  {
+    "id": "52",
+    "release_id": "39450392",
+    "master_id": "0",
+    "title": "Путешествие вокруг Солнца",
+    "artist": "Би-2"
+  },
+  {
+    "id": "53",
+    "release_id": "2578691",
+    "master_id": "274624",
+    "title": "A Thousand Suns",
+    "artist": "Linkin Park"
+  },
+  {
+    "id": "54",
+    "release_id": "26978462",
+    "master_id": "3084500",
+    "title": "Awesome Mix Vol 3",
+    "artist": "Guardians Of The Galaxy"
+  },
+  {
+    "id": "56",
+    "release_id": "16032457",
+    "master_id": "74519",
+    "title": "Hybrid Theory [HT:20]",
+    "artist": "Linkin Park",
+    "part": 0
+  },
+  {
+    "id": "57",
+    "release_id": "16032457",
+    "master_id": "74519",
+    "title": "Reanimation [HT:20]",
+    "artist": "Linkin Park",
+    "part": 1
+  },
+  {
+    "id": "58",
+    "release_id": "16032457",
+    "master_id": "74519",
+    "title": "B-Side Rarities [HT:20]",
+    "artist": "Linkin Park",
+    "part": 2
   }
 ]
